@@ -54,7 +54,6 @@ DEFAULT_SEARCH_QUERIES = [
     {"url": "https://www.kijiji.ca/b-hamilton/ender-3/k0l80014", "label": "ender 3"},
     {"url": "https://www.kijiji.ca/b-hamilton/anycubic/k0l80014", "label": "anycubic"},
     {"url": "https://www.kijiji.ca/b-hamilton/voron/k0l80014", "label": "voron"},
-    {"url": "https://www.sovol3d.com/products/sovol-zero-3d-printer?variant=50760656060725", "label": "sovol zero"},
     {
         "url": "https://www.formbot3d.com/products/voron-series-salad-fork-180mm-printers-for-ants-scaled-down-trident-high-quality-corexy-3d-printer-kit?VariantsId=11156",
         "label": "formbot salad fork",
@@ -66,14 +65,6 @@ DEFAULT_SEARCH_QUERIES = [
     {
         "url": "https://www.formbot3d.com/products/voron-v02-corexy-3d-printer-kit-with-high-quality-parts?VariantsId=11017",
         "label": "formbot v0.2 r1",
-    },
-    {
-        "url": "https://www.formbot3d.com/products/voron-trident-r1-pro-corexy-3d-printer-kit-with-best-quality-parts?VariantsId=10505",
-        "label": "formbot trident r1",
-    },
-    {
-        "url": "https://www.formbot3d.com/products/voron-24-r2-pro-corexy-3d-printer-kit-with-m8p-cb1-board-and-canbus-wiring-system?VariantsId=10457",
-        "label": "formbot 2.4 r2",
     },
     {
         "url": "https://3dprintingcanada.com/products/bambu-lab-p1s",
