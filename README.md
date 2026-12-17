@@ -261,13 +261,13 @@ Configure scrape interval in the Settings page (`scrape_interval_hours`).
 - **Price Format**: Listings store both `price` and `currency`
 - **Aurora Data**: Retail prices are in USD but tracked as CAD for comparison
 
-## Contributing
+## Contributing and security
 
-Pull requests welcome! Please ensure code follows existing style and includes tests.
+See the [contribution guide](.github/CONTRIBUTING.md), [code of conduct](.github/CODE_OF_CONDUCT.md), and [security policy](.github/SECURITY.md). Use issues for bugs and feature requests; report vulnerabilities privately.
 
 ## License
 
-MIT License - see LICENSE file for details
+[MIT](LICENSE). Third-party dependencies and assets retain their own licenses.
 
 ## Acknowledgments
 
