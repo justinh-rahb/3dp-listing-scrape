@@ -261,20 +261,6 @@ Configure scrape interval in the Settings page (`scrape_interval_hours`).
 - **Price Format**: Listings store both `price` and `currency`
 - **Aurora Data**: Retail prices are in USD but tracked as CAD for comparison
 
-## Contributing
-
-Pull requests welcome! Please ensure code follows existing style and includes tests.
-
-## License
-
-MIT License - see LICENSE file for details
-
-## Acknowledgments
-
-- [Aurora Tech Channel](https://auroratechchannel.com/) for providing comprehensive 3D printer pricing data
-- Kijiji for providing a platform for local buying/selling
-
-
 ## Contributing and security
 
 See the [contribution guide](.github/CONTRIBUTING.md), [code of conduct](.github/CODE_OF_CONDUCT.md), and [security policy](.github/SECURITY.md). Use issues for bugs and feature requests; report vulnerabilities privately.
@@ -282,3 +268,8 @@ See the [contribution guide](.github/CONTRIBUTING.md), [code of conduct](.github
 ## License
 
 [MIT](LICENSE). Third-party dependencies and assets retain their own licenses.
+
+## Acknowledgments
+
+- [Aurora Tech Channel](https://auroratechchannel.com/) for providing comprehensive 3D printer pricing data
+- Kijiji for providing a platform for local buying/selling
